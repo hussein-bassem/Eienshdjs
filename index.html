@@ -32,7 +32,7 @@ progress{width:260px;height:4px;accent-color:#eccb85}
 <canvas id="sky"></canvas>
 
 <section id="lock">
-  <h2>اكتب الرمز</h2><small>اليوم اللي بدينا بيه</small>
+  <h2>اكتبي الرمز</h2><small>اليوم اللي بدينا بيه</small>
   <div id="dots"></div><div id="pad"></div>
 </section>
 
@@ -44,14 +44,14 @@ progress{width:260px;height:4px;accent-color:#eccb85}
     <div class="row"><div><b id="h"></b><br>ساعة</div><div><b id="m"></b><br>دقيقة</div><div><b id="s"></b><br>ثانية</div></div>
     <p id="ymd"></p>
   </section>
-  <section><h2>رسالتي لك</h2><div class="card" id="letter"></div></section>
+  <section><h2></h2>رسالتي الج</h2><div class="card" id="letter"></div></section>
   <section>
-    <h2>تدري؟</h2><small>المس النجمة اللي تلمع</small>
+    <h2>تدرين؟</h2><small>المسي النجمة اللي تلمع</small>
     <svg viewBox="0 0 300 280"><polyline id="line" fill="none" stroke="#d9b06a"/><g id="stars"></g></svg>
     <p id="msg"></p>
   </section>
   <section>
-    <h2>أغنية لك</h2><div id="moon"></div><p id="song"></p>
+    <h2>أغنية لزهرتي</h2><div id="moon"></div><p id="song"></p>
     <progress id="bar" value="0" max="1"></progress>
     <button id="play">▶</button>
   </section>
@@ -60,13 +60,13 @@ progress{width:260px;height:4px;accent-color:#eccb85}
 <script>
 // ===== عدّل معلوماتك هنا =====
 const CFG = {
-  name: "أحمد",
+  name: "زهرتي",
   start: "2026-09-19",        // تاريخ بدايتكم: سنة-شهر-يوم
   code: "19092026",           // الرمز: يوم شهر سنة
-  letter: "حبيبي، كل سنة وأنت بخير 🤍\n\nأتمنى تكون سنتك مليانة فرح ونجاح، وتنسى بيها كل يوم تعبك.\n\nوأتمنى كل السنين الجاية نكون بيها سوه.",
+  letter: "حبيبتي، كل سنة وأنتِ بخير 🤍\n\nأتمنى تكون هل السنه مليانة فرح ونجاح، وتنسين بيها كل يوم تعبج.\n\nوأتمنى كل السنين الجاية نكون بيها سوه.",
   song: "كل سنة حبك أضل - حسين الغزال",
   audio: "song.mp3",          // ملف الأغنية بنفس المكان
-  stars: ["أحب ضحكتك","أنت أماني","وياك الوقت يطير","تعرف كل تفاصيلي","أنت أحلى صدفة","أحب صوتك","فخور بيك","ما أملّ منك","أنت راحتي","أختارك كل مرة","أتمنى نبقى سوه للأبد ❤️"]
+  stars: ["أحب ضحكتج","أنتِ أماني","وياج الوقت يطير","تعرفين كل تفاصيلي","أنتِ أحلى صدفة","أحب صوتج","فخور بيج","ما أملّ منج","أنتِ راحتي","أختارج كل مرة","أتمنى نبقى سوه للأبد ❤️"]
 };
 // ==============================
 const $ = id => document.getElementById(id);
@@ -89,7 +89,7 @@ dots();
 
 // النصوص والعداد
 const start = new Date(CFG.start+"T00:00:00");
-$("greet").textContent = "كل عام وأنت بخير يا "+CFG.name;
+$("greet").textContent = "كل عام وأنتِ بخير يا "+CFG.name;
 $("since").textContent = "سوه من "+CFG.start.split("-").reverse().join("-");
 $("letter").textContent = CFG.letter;
 $("song").textContent = CFG.song;
