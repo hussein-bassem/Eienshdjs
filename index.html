@@ -44,7 +44,7 @@ progress{width:260px;height:4px;accent-color:#eccb85}
     <div class="row"><div><b id="h"></b><br>ساعة</div><div><b id="m"></b><br>دقيقة</div><div><b id="s"></b><br>ثانية</div></div>
     <p id="ymd"></p>
   </section>
-  <section><h2></h2>رسالتي الج</h2><div class="card" id="letter"></div></section>
+  <section><h2>رسالتي الج</h2><div class="card" id="letter"></div></section>
   <section>
     <h2>تدرين؟</h2><small>المسي النجمة اللي تلمع</small>
     <svg viewBox="0 0 300 280"><polyline id="line" fill="none" stroke="#d9b06a"/><g id="stars"></g></svg>
@@ -65,7 +65,7 @@ const CFG = {
   code: "19092026",           // الرمز: يوم شهر سنة
   letter: "حبيبتي، كل سنة وأنتِ بخير 🤍\n\nأتمنى تكون هل السنه مليانة فرح ونجاح، وتنسين بيها كل يوم تعبج.\n\nوأتمنى كل السنين الجاية نكون بيها سوه.",
   song: "كل سنة حبك أضل - حسين الغزال",
-  audio: "song.mp3",          // ملف الأغنية بنفس المكان
+  audio: "song2.mp3",          // ملف الأغنية بنفس المكان
   stars: ["أحب ضحكتج","أنتِ أماني","وياج الوقت يطير","تعرفين كل تفاصيلي","أنتِ أحلى صدفة","أحب صوتج","فخور بيج","ما أملّ منج","أنتِ راحتي","أختارج كل مرة","أتمنى نبقى سوه للأبد ❤️"]
 };
 // ==============================
@@ -131,7 +131,7 @@ svg.onclick = e => {
 
 // الأغنية
 const audio = new Audio(CFG.audio);
-$("play").onclick = () => audio.paused ? audio.play().catch(()=>$("song").textContent="ضيف ملف song.mp3") : audio.pause();
+$("play").onclick = () => audio.paused ? audio.play().catch(()=>$("song").textContent="ضيف ملف song2.mp3") : audio.pause();
 audio.onplay = () => { $("play").textContent="❚❚"; $("moon").classList.add("spin"); };
 audio.onpause = () => { $("play").textContent="▶"; $("moon").classList.remove("spin"); };
 audio.ontimeupdate = () => $("bar").value = audio.currentTime/audio.duration || 0;
